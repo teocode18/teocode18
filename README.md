@@ -1,4 +1,4 @@
-## 🔭No time to waste, let's code and make it ace!
+## 🤝 Always learning, always happy to connect
 
 Hi, I'm Teodor 👋 a Computer Science student at the University of Leeds. I'm a bit of a jack of all trades: software engineering, data science, risk management and quantitative finance. The common thread is using code and data to understand risk, save people's time and money, and help them make better decisions.
 
