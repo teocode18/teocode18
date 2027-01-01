@@ -1,20 +1,12 @@
 ## 🔭No time to waste, let's code and make it ace!
 
-documenting my time at the university of leeds studying computer science :)
+Hi, I'm Teodor 👋 a Computer Science student at the University of Leeds. I'm a bit of a jack of all trades: software engineering, data science, risk management and quantitative finance. The common thread is using code and data to understand risk, save people time and money, and help them make better decisions.
 
+### 🎯 What I'm into
+- **Software engineering:** writing clean, reusable code and automating repetitive work
+- **Data science:** turning messy data into models and clear insight
+- **Risk management:** understanding how credit and market risk are measured
+- **Quantitative finance:** markets, portfolios, and the maths behind them
 
-
-<!--
-**teocode18/teocode18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 On my radar
+- FRM (Financial Risk Manager) and CFA Program: building towards professional qualifications in risk and investment
