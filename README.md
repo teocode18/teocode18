@@ -15,17 +15,8 @@ Hi, I'm Teodor 👋 a Computer Science student at the University of Leeds. I'm a
 - FRM (Financial Risk Manager) and CFA Program: building towards professional qualifications in risk and investment
 
 ### 📚 Certifications and learning
-**Certifications**
-- Microsoft Certified: Azure AI Fundamentals
+**Certification:** Microsoft Certified: Azure AI Fundamentals
 
-**Courses**
-- Yale: Financial Markets
-- Finance Accelerator Amplify
-- DataCamp: Introduction to Python for Finance
-- DataCamp: Intermediate Python for Finance
-- DataCamp: Credit Risk Modelling
-- LinkedIn: Corporate Finance Foundations
+**Courses:** Yale: Financial Markets · Finance Accelerator Amplify · DataCamp: Introduction to Python for Finance · DataCamp: Intermediate Python for Finance · DataCamp: Credit Risk Modelling · LinkedIn: Corporate Finance Foundations
 
-**Job simulations (Forage)**
-- Goldman Sachs: Risk
-- Lloyds Banking Group: Data Science
+**Job simulations (Forage):** Goldman Sachs: Risk · Lloyds Banking Group: Data Science
